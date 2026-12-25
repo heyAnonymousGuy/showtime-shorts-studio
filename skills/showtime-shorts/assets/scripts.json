@@ -1,0 +1,36 @@
+[
+  {
+    "id": "first-look",
+    "title": "A first look at my game",
+    "caption": "A quick gameplay preview. {soon}",
+    "lines": [
+      {
+        "say": "Take a look",
+        "tag": [
+          "place",
+          "run"
+        ]
+      },
+      {
+        "say": "at this game.",
+        "tag": [
+          "run",
+          "place"
+        ]
+      },
+      {
+        "say": "Here is the lobby.",
+        "tag": [
+          "place"
+        ]
+      },
+      {
+        "say": "And here is gameplay.",
+        "tag": [
+          "run",
+          "hide"
+        ]
+      }
+    ]
+  }
+]

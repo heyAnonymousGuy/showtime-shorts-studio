@@ -1,0 +1,41 @@
+{
+  "names": [
+    "player_one",
+    "player_two",
+    "player_three",
+    "player_four",
+    "player_five",
+    "player_six"
+  ],
+  "ago": [
+    "2 days ago",
+    "1 day ago",
+    "5 hours ago"
+  ],
+  "pile_ago": [
+    "3 hours ago",
+    "1 hour ago"
+  ],
+  "before": {
+    "any": [
+      "When is the release?"
+    ],
+    "name": [
+      "What is the game called?"
+    ],
+    "pile": [
+      "When can we play?"
+    ]
+  },
+  "after": {
+    "any": [
+      "Where can I play?"
+    ],
+    "name": [
+      "What is the game called?"
+    ],
+    "pile": [
+      "Can friends join?"
+    ]
+  }
+}

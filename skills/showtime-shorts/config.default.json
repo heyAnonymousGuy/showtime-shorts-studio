@@ -1,0 +1,43 @@
+{
+  "game": "My Game",
+  "released": false,
+  "clips_folder": "",
+  "videos_per_day": 3,
+  "post_times": [
+    "12:00",
+    "17:00",
+    "20:00"
+  ],
+  "delivery": "chat",
+  "platforms": [
+    "tiktok",
+    "youtube"
+  ],
+  "accounts": {
+    "tiktok": "",
+    "youtube": ""
+  },
+  "auto_post": false,
+  "hashtags": {
+    "tiktok": "#gaming #shorts",
+    "youtube": "#gaming #shorts"
+  },
+  "tiktok": {
+    "visibility": "Everyone",
+    "your_brand": true,
+    "ai_label": true
+  },
+  "youtube": {
+    "visibility": "Public",
+    "made_for_kids": null
+  },
+  "voice": {
+    "name": "Adam",
+    "voice_id": "",
+    "model": "eleven_v4",
+    "speed": 1.4
+  },
+  "sounds": true,
+  "look": "gamma=1.13:contrast=1.04:saturation=1.12",
+  "card": "assets/card.png"
+}
