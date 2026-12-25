@@ -17,6 +17,9 @@ Reference analysis is approximate. Use authorized footage and audio.
 Online icon search uses Iconify and records source metadata. Review licenses
 before publishing. Never post or purchase credits without user authorization.
 
-The bundled caption font is Bangers. To use a locally licensed custom font,
-set SHOWTIME_CAPTION_FONT to its absolute path. Configure your own voice ID
+The default caption font is Ninja Naruto by sk89q. Its embedded license
+permits free redistribution of the unmodified font, subject to the terms in
+assets/fonts/Ninja-Naruto-LICENSE.txt. Bangers is also bundled under the SIL
+Open Font License. Set SHOWTIME_CAPTION_FONT to a font's absolute path to
+override the default. Configure your own voice ID
 and ElevenLabs API key locally if using speech synthesis.

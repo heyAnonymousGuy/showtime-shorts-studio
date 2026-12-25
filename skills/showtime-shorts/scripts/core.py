@@ -105,5 +105,5 @@ def next_slot(led, cfg, platform):
 
 
 def caption_font():
-    """Optional user-owned font, otherwise bundled Bangers."""
-    return Path(os.environ.get("SHOWTIME_CAPTION_FONT") or SKILL / "assets/fonts/caption.ttf")
+    """Use a local override or the bundled, unmodified Ninja Naruto font."""
+    return Path(os.environ.get("SHOWTIME_CAPTION_FONT") or SKILL / "assets/fonts/njnaruto.ttf")

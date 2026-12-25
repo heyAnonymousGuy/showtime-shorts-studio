@@ -11,10 +11,22 @@ Install ffmpeg and ffprobe and add them to PATH. Launch the editor with
 
 ## Fonts and assets
 
-The bundled Bangers and Roboto fonts include their SIL Open Font License
-files in `skills/showtime-shorts/assets/fonts`. Placeholder art is generated
-for this project. To use your own caption font, set
-`SHOWTIME_CAPTION_FONT` to its path. No proprietary fonts are bundled.
+The default font is Ninja Naruto by sk89q. Its embedded license permits
+personal and commercial use and free redistribution of the unmodified font.
+It prohibits modification and sale of the font alone or with another product.
+The font and its license are included unchanged in
+`skills/showtime-shorts/assets/fonts`. The original type rights are credited
+in the license. This project is unofficial and has no affiliation with Naruto
+rights holders.
+
+The included license text was extracted from the supplied font's name
+table. The font is also listed on [DaFont](https://www.dafont.com/ninja-naruto.font).
+Keep the license alongside any free redistribution.
+
+Bangers and Roboto are also included under the SIL Open Font License.
+Their license files are in the same folder. To use Bangers or another font,
+set `SHOWTIME_CAPTION_FONT` to its absolute path. Placeholder art is generated
+for this project.
 
 ## Layout
 
